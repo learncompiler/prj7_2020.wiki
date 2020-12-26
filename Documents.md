@@ -5,6 +5,7 @@
 + [第四次讨论](https://github.com/learncompiler/prj7_2020/blob/main/doc/discuss4.md)
 + [第五次讨论](https://github.com/learncompiler/prj7_2020/blob/main/doc/discuss5.md)（虽然这周没有集体讨论）
 + [第六次讨论](https://github.com/learncompiler/prj7_2020/blob/main/doc/discuss6.md)
++ [最终展示](https://github.com/learncompiler/prj7_2020/blob/main/doc/finalpre.pdf)
 
 ## 其他文档
 + [Dafny调研](https://github.com/learncompiler/prj7_2020/blob/main/doc/dafny_intro.md)
